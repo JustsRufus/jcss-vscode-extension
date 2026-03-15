@@ -1,0 +1,110 @@
+{
+  "Drc Directive": {
+    "prefix": "@drc",
+    "body": [
+      "@drc('jcss')"
+    ],
+    "description": "Create the initial JCSS DRC directive"
+  },
+  "_Drc Directive": {
+    "prefix": "drc",
+    "body": [
+      "@drc('jcss')"
+    ],
+    "description": "Create the initial JCSS DRC directive"
+  },
+  "Page Directive": {
+    "prefix": "@page",
+    "body": [
+      "@page([$1, $2]){",
+      "    body{",
+      "        $3",
+      "    }",
+      "}"
+    ],
+    "description": "Create a JCSS page"
+  },
+  "_Page Directive": {
+    "prefix": "page",
+    "body": [
+      "@page([$1, $2]){",
+      "    body{",
+      "        $3",
+      "    }",
+      "}"
+    ],
+    "description": "Create a JCSS page"
+  },
+
+  "Function Directive": {
+    "prefix": "@function",
+    "body": [
+      "@function($1){",
+      "    $2",
+      "}"
+    ],
+    "description": "Create a JCSS function"
+  },
+  "_Function Directive": {
+    "prefix": "function",
+    "body": [
+      "@function($1){",
+      "    $2",
+      "}"
+    ],
+    "description": "Create a JCSS function"
+  },
+
+  "Style Directive": {
+    "prefix": "@style",
+    "body": [
+      "@style($1){",
+      "    $2",
+      "}"
+    ],
+    "description": "Create a JCSS style block"
+  },
+  "_Style Directive": {
+    "prefix": "style",
+    "body": [
+      "@style($1){",
+      "    $2",
+      "}"
+    ],
+    "description": "Create a JCSS style block"
+  },
+
+  "Script Directive": {
+    "prefix": "@script",
+    "body": [
+      "@script($1){",
+      "    $2",
+      "}"
+    ],
+    "description": "Create a JCSS script block"
+  },
+  "_Script Directive": {
+    "prefix": "script",
+    "body": [
+      "@script($1){",
+      "    $2",
+      "}"
+    ],
+    "description": "Create a JCSS script block"
+  },
+
+  "Import Directive": {
+    "prefix": "@import",
+    "body": [
+      "@import($1)"
+    ],
+    "description": "Import a JCSS module"
+  },
+  "_Import Directive": {
+    "prefix": "import",
+    "body": [
+      "@import($1)"
+    ],
+    "description": "Import a JCSS module"
+  }
+}

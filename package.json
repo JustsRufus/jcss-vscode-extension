@@ -1,0 +1,54 @@
+{
+  "name": "jcss",
+  "displayName": "JCSS Syntax Colorizer",
+  "description": "Colorize the JCSS syntax",
+  "version": "0.0.1",
+
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+
+  "categories": [
+    "Programming Languages"
+  ],
+
+  "main": "./extension.js",
+
+  "activationEvents": [
+    "onLanguage:jcss"
+  ],
+
+  "contributes": {
+
+    "languages": [
+      {
+        "id": "jcss",
+        "aliases": ["JCSS", "jcss"],
+        "extensions": [".jcss"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+
+    "grammars": [
+      {
+        "language": "jcss",
+        "scopeName": "source.jcss",
+        "path": "./syntaxes/jcss.tmLanguage.json"
+      }
+    ],
+
+    "snippets": [
+      {
+        "language": "jcss",
+        "path": "./snippets/jcss.json"
+      }
+    ],
+    "publisher": "rufus",
+
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/JustsRufus/jcss-vscode-extension"
+    }
+
+  }
+}

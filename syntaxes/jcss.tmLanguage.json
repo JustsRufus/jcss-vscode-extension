@@ -1,0 +1,153 @@
+{
+  "scopeName": "source.jcss",
+  "name": "JCSS",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#directives" },
+    { "include": "#defaults" },
+    { "include": "#parentSelector" },
+    { "include": "#selectors" },
+    { "include": "#attributes" },
+    { "include": "#pseudoClasses" },
+    { "include": "#properties" },
+    { "include": "#functionCall" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#colors" }
+  ],
+
+  "repository": {
+
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.jcss",
+          "match": "\\\\.*$"
+        },
+        {
+          "name": "comment.block.jcss",
+          "begin": "\\\\\\*",
+          "end": "\\*\\\\"
+        }
+      ]
+    },
+
+    "directives": {
+      "patterns": [
+        {
+          "name": "keyword.control.directive.jcss",
+          "match": "@(page|function|import|drc|style|script)"
+        }
+      ]
+    },
+
+    "defaults": {
+      "patterns": [
+        {
+          "name": "keyword.other.defaults.jcss",
+          "match": "@defaults"
+        }
+      ]
+    },
+
+    "parentSelector": {
+      "patterns": [
+        {
+          "name": "keyword.control.parent-selector.jcss",
+          "match": "&"
+        }
+      ]
+    },
+
+    "selectors": {
+      "patterns": [
+        {
+          "name": "entity.name.tag.jcss",
+          "match": "\\b(body|form|input|div|span|button|html)\\b"
+        },
+        {
+          "name": "entity.other.attribute-name.class.jcss",
+          "match": "\\.[a-zA-Z0-9_-]+"
+        },
+        {
+          "name": "entity.other.attribute-name.id.jcss",
+          "match": "#[a-zA-Z0-9_-]+"
+        }
+      ]
+    },
+
+    "attributes": {
+      "patterns": [
+        {
+          "name": "entity.other.attribute-name.jcss",
+          "match": "\\[[a-zA-Z-]+"
+        },
+        {
+          "name": "string.quoted.double.attribute.jcss",
+          "match": "\"[^\"]*\""
+        }
+      ]
+    },
+
+    "pseudoClasses": {
+      "patterns": [
+        {
+          "name": "entity.other.pseudo-class.jcss",
+          "match": ":[a-zA-Z-]+"
+        }
+      ]
+    },
+
+    "properties": {
+      "patterns": [
+        {
+          "name": "support.type.property-name.jcss",
+          "match": "\\b(position|inset|dimention|dimension|background|background-image|background-size|display|flex-direction|gap|padding|margin|border|border-radius|box-shadow|backdrop-filter|overflow|align-items|justify-content|axe|text|function|font-family|font-size|font-weight|transition|scale|opacity|visibility|transform|box-sizing|color)\\b(?=\\s*:)"
+        }
+      ]
+    },
+
+    "functionCall": {
+      "patterns": [
+        {
+          "name": "entity.name.function.jcss",
+          "match": "(?<=function:\\s)[a-zA-Z0-9_-]+"
+        }
+      ]
+    },
+
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.jcss",
+          "begin": "\"",
+          "end": "\""
+        },
+        {
+          "name": "string.quoted.single.jcss",
+          "begin": "'",
+          "end": "'"
+        }
+      ]
+    },
+
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.jcss",
+          "match": "\\b[0-9]+(px|vh|vw|em|rem|%)?\\b"
+        }
+      ]
+    },
+
+    "colors": {
+      "patterns": [
+        {
+          "name": "constant.other.color.jcss",
+          "match": "#[0-9a-fA-F]{3,8}"
+        }
+      ]
+    }
+
+  }
+}
